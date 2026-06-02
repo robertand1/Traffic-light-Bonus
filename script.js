@@ -4,9 +4,7 @@ let indexColor = 0;
 function autoChangeColor() {
     let element = document.getElementById("light"); 
     ++indexColor;
-    if (indexColor === color.length) {
-        indexColor = 0;
-    }
+    indexColor = indexColor % color.length;
     element.style.backgroundColor = color[indexColor];
 }
 
