@@ -1,14 +1,3 @@
-function changeColor() {
-    let element = document.getElementById("light");
-    if (element.style.backgroundColor === "yellow") {
-        element.style.backgroundColor = "green";
-    } else if (element.style.backgroundColor === "green"){
-        element.style.backgroundColor = "red";
-    } else {
-        element.style.backgroundColor = "yellow";
-    }
-}
-
 let color = ["red", "yellow", "green"];
 let indexColor = 0; 
 
